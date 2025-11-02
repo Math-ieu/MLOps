@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ML Model Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>ML Model Prediction</h1>
+        <div class="prediction-form">
+            <form id="predictionForm">
+                <!-- Form fields will be added based on model requirements -->
+                <button type="submit">Predict</button>
+            </form>
+        </div>
+        <div id="result" class="result-container">
+            <!-- Prediction results will be displayed here -->
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
